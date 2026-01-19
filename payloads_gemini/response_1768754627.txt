@@ -1,0 +1,83 @@
+{
+  "reason": "Inspected iterations 01 and 02. Adjusted temperature and tint to reduce the overly strong blue cast on the skin, aiming for more natural shadows and photorealistic color consistency for the child's face while retaining the cool night environment. Slightly lifted shadows and blacks for better detail in dark areas and increased orange saturation to subtly warm skin tones.",
+  "tools_to_use": [
+    "adjust_exposure",
+    "adjust_contrast",
+    "adjust_highlights",
+    "adjust_shadows",
+    "adjust_whites",
+    "adjust_blacks",
+    "adjust_temp_tint",
+    "adjust_saturation",
+    "adjust_vibrance",
+    "adjust_color_mixer"
+  ],
+  "parameters": {
+    "adjust_exposure": {
+      "value": -10.0
+    },
+    "adjust_contrast": {
+      "value": 1.1
+    },
+    "adjust_highlights": {
+      "value": -15.0
+    },
+    "adjust_shadows": {
+      "value": 7.0
+    },
+    "adjust_whites": {
+      "value": -15.0
+    },
+    "adjust_blacks": {
+      "value": -8.0
+    },
+    "adjust_temp_tint": {
+      "temp": -15.0,
+      "tint": -10.0
+    },
+    "adjust_saturation": {
+      "scale": 0.85
+    },
+    "adjust_vibrance": {
+      "strength": 0.2
+    },
+    "adjust_color_mixer": {
+      "red": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.05
+      },
+      "orange": {
+        "hue_shift": 0,
+        "sat_scale": 1.05,
+        "lum_scale": 1.05
+      },
+      "yellow": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "green": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "cyan": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "blue": {
+        "hue_shift": 0,
+        "sat_scale": 1.1,
+        "lum_scale": 0.95
+      },
+      "purple": {
+        "hue_shift": 0,
+        "sat_scale": 1.1,
+        "lum_scale": 0.95
+      }
+    }
+  },
+  "status": "in_progress"
+}

@@ -1,0 +1,83 @@
+{
+  "reason": "Inspected iteration 01. Adjusted exposure and blacks to reveal slightly more detail while maintaining a dark night environment. Further reduced highlights and whites for a deeper night feel. Refined the cool color balance by adjusting temperature and tint. Slightly decreased overall saturation and vibrance. Increased luminance for orange and red to prevent skin tones from being overly darkened, and enhanced blue and purple saturation for a richer night color.",
+  "tools_to_use": [
+    "adjust_exposure",
+    "adjust_contrast",
+    "adjust_highlights",
+    "adjust_shadows",
+    "adjust_whites",
+    "adjust_blacks",
+    "adjust_temp_tint",
+    "adjust_saturation",
+    "adjust_vibrance",
+    "adjust_color_mixer"
+  ],
+  "parameters": {
+    "adjust_exposure": {
+      "value": -10.0
+    },
+    "adjust_contrast": {
+      "value": 1.10
+    },
+    "adjust_highlights": {
+      "value": -15.0
+    },
+    "adjust_shadows": {
+      "value": 5.0
+    },
+    "adjust_whites": {
+      "value": -15.0
+    },
+    "adjust_blacks": {
+      "value": -10.0
+    },
+    "adjust_temp_tint": {
+      "temp": -20.0,
+      "tint": -15.0
+    },
+    "adjust_saturation": {
+      "scale": 0.80
+    },
+    "adjust_vibrance": {
+      "strength": 0.2
+    },
+    "adjust_color_mixer": {
+      "red": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.05
+      },
+      "orange": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.05
+      },
+      "yellow": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "green": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "cyan": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "blue": {
+        "hue_shift": 0,
+        "sat_scale": 1.1,
+        "lum_scale": 0.95
+      },
+      "purple": {
+        "hue_shift": 0,
+        "sat_scale": 1.1,
+        "lum_scale": 0.95
+      }
+    }
+  },
+  "status": "in_progress"
+}

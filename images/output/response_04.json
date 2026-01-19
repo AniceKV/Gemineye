@@ -1,0 +1,83 @@
+{
+  "reason": "Inspected iterations 01, 02, and 03. The previous attempts were not dark or cool enough for a night environment, and shadows were lifted. This iteration significantly lowers exposure, further reduces highlights/whites, deepens shadows/blacks, and applies a much cooler temperature and tint to emulate night, while enhancing blue/purple saturation and decreasing their luminosity.",
+  "tools_to_use": [
+    "adjust_exposure",
+    "adjust_contrast",
+    "adjust_highlights",
+    "adjust_shadows",
+    "adjust_whites",
+    "adjust_blacks",
+    "adjust_temp_tint",
+    "adjust_saturation",
+    "adjust_vibrance",
+    "adjust_color_mixer"
+  ],
+  "parameters": {
+    "adjust_exposure": {
+      "value": -20.0
+    },
+    "adjust_contrast": {
+      "value": 1.25
+    },
+    "adjust_highlights": {
+      "value": -25.0
+    },
+    "adjust_shadows": {
+      "value": -15.0
+    },
+    "adjust_whites": {
+      "value": -20.0
+    },
+    "adjust_blacks": {
+      "value": -25.0
+    },
+    "adjust_temp_tint": {
+      "temp": -35.0,
+      "tint": -20.0
+    },
+    "adjust_saturation": {
+      "scale": 0.7
+    },
+    "adjust_vibrance": {
+      "strength": 0.1
+    },
+    "adjust_color_mixer": {
+      "red": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "orange": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "yellow": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "green": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "cyan": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "blue": {
+        "hue_shift": 0,
+        "sat_scale": 1.15,
+        "lum_scale": 0.85
+      },
+      "purple": {
+        "hue_shift": 0,
+        "sat_scale": 1.15,
+        "lum_scale": 0.85
+      }
+    }
+  },
+  "status": "in_progress"
+}

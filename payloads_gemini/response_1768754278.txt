@@ -1,0 +1,83 @@
+{
+  "reason": "Inspected iteration 00. To achieve a 'noir' style, I am desaturating the image to its minimum allowed value, increasing contrast, and deepening shadows and blacks for a dramatic look, while slightly boosting whites for definition. I'm being careful to preserve details on the child's face in the grayscale conversion.",
+  "tools_to_use": [
+    "adjust_exposure",
+    "adjust_contrast",
+    "adjust_highlights",
+    "adjust_shadows",
+    "adjust_whites",
+    "adjust_blacks",
+    "adjust_temp_tint",
+    "adjust_saturation",
+    "adjust_vibrance",
+    "adjust_color_mixer"
+  ],
+  "parameters": {
+    "adjust_exposure": {
+      "value": 0.0
+    },
+    "adjust_contrast": {
+      "value": 1.2
+    },
+    "adjust_highlights": {
+      "value": -10.0
+    },
+    "adjust_shadows": {
+      "value": -20.0
+    },
+    "adjust_whites": {
+      "value": 10.0
+    },
+    "adjust_blacks": {
+      "value": -20.0
+    },
+    "adjust_temp_tint": {
+      "temp": 0.0,
+      "tint": 0.0
+    },
+    "adjust_saturation": {
+      "scale": 0.5
+    },
+    "adjust_vibrance": {
+      "strength": 0.0
+    },
+    "adjust_color_mixer": {
+      "red": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "orange": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "yellow": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "green": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "cyan": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "blue": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      },
+      "purple": {
+        "hue_shift": 0,
+        "sat_scale": 1.0,
+        "lum_scale": 1.0
+      }
+    }
+  },
+  "status": "in_progress"
+}

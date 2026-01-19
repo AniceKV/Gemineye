@@ -1,0 +1,36 @@
+{
+  "reason": "Inspected iterations 0, 1, 2, 3, and 4. The goal is to emulate a night environment while carefully preserving skin texture and avoiding blotchy coloration. Adjusting exposure and color temperature to create a darker, cooler scene, while balancing highlights, shadows, whites, and blacks to deepen the night effect without harsh artifacts or loss of natural shadows on the skin. Saturation and vibrance are slightly reduced for a realistic night feel.",
+  "tools_to_use": [
+    "adjust_exposure",
+    "adjust_contrast",
+    "adjust_highlights",
+    "adjust_shadows",
+    "adjust_whites",
+    "adjust_blacks",
+    "adjust_temp_tint",
+    "adjust_saturation",
+    "adjust_vibrance",
+    "adjust_color_mixer"
+  ],
+  "parameters": {
+    "adjust_exposure": { "value": -30.0 },
+    "adjust_contrast": { "value": 1.2 },
+    "adjust_highlights": { "value": -25.0 },
+    "adjust_shadows": { "value": -20.0 },
+    "adjust_whites": { "value": -25.0 },
+    "adjust_blacks": { "value": -30.0 },
+    "adjust_temp_tint": { "temp": -35.0, "tint": 0.0 },
+    "adjust_saturation": { "scale": 0.75 },
+    "adjust_vibrance": { "strength": 0.25 },
+    "adjust_color_mixer": {
+      "red":    { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "orange": { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "yellow": { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "green":  { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "cyan":   { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "blue":   { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 },
+      "purple": { "hue_shift": 0, "sat_scale": 1.0, "lum_scale": 1.0 }
+    }
+  },
+  "status": "in_progress"
+}
